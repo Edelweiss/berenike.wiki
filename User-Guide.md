@@ -149,11 +149,11 @@ Choose a topic from the Table of Contents above to learn more about specific fea
 
 For new users, we recommend reading the topics in this order:
 
-1. Start with **[Viewing and Searching Finds](./Viewing-Finds.md)** to understand how to navigate the data
-2. Move to **[Adding New Records](./Adding-New-Records.md)** if you have editor permissions
-3. Review **[FileMaker Data Integration](./FileMaker-Integration.md)** for bulk data operations
-4. Explore **[HeidICON Integration](./HeidICON-Integration.md)** for image management
-5. Consult **[User Management](./User-Management.md)** if you're an administrator
+1. Start with **[[Viewing Finds]]** to understand how to navigate the data
+2. Move to **[[Adding New Records]]** if you have editor permissions
+3. Review **[[FileMaker Integration]]** for bulk data operations
+4. Explore **[[HeidICON Integration]]** for image management
+5. Consult **[[User Management]]** if you're an administrator
 
 ---
 
