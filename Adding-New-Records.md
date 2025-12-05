@@ -603,11 +603,11 @@ Before data entry:
 
 ## Related Topics
 
-- [Viewing and Searching Finds](./Viewing-Finds.md) - Find records after creation
-- [FileMaker Integration](./FileMaker-Integration.md) - Bulk imports
-- [HeidICON Integration](./HeidICON-Integration.md) - Adding images
-- [Admin Dashboard](./Admin-Dashboard.md) - Quick access to creation forms
-- [User Guide Home](./User-Guide.md) - Return to main guide
+- [[Viewing Finds]] - Find records after creation
+- [[FileMaker Integration]] - Bulk imports
+- [[HeidICON Integration]] - Adding images
+- [[Admin Dashboard]] - Quick access to creation forms
+- [[User Guide]] - Return to main guide
 
 ---
 
