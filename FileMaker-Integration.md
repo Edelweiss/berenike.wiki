@@ -799,10 +799,10 @@ For regular updates:
 
 ## Related Topics
 
-- [Adding New Records](./Adding-New-Records.md) - Manual data entry
-- [Viewing Finds](./Viewing-Finds.md) - Verify imported data
-- [HeidICON Integration](./HeidICON-Integration.md) - Import image IDs
-- [User Guide Home](./User-Guide.md) - Return to main guide
+- [[Adding New Records]] - Manual data entry
+- [[Viewing Finds]] - Verify imported data
+- [[HeidICON Integration]] - Import image IDs
+- [[User Guide]] - Return to main guide
 
 ## External Resources
 
