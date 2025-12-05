@@ -486,11 +486,11 @@ Check regularly for:
 
 ## Related Topics
 
-- [User Management](./User-Management.md) - Admin Actions details
-- [Adding New Records](./Adding-New-Records.md) - Edit Actions details
-- [Viewing Finds](./Viewing-Finds.md) - Quick Links destinations
-- [HeidICON Integration](./HeidICON-Integration.md) - External resource
-- [User Guide Home](./User-Guide.md) - Return to main guide
+- [[User Management]] - Admin Actions details
+- [[Adding New Records]] - Edit Actions details
+- [[Viewing Finds]] - Quick Links destinations
+- [[HeidICON Integration]] - External resource
+- [[User Guide]] - Return to main guide
 
 ## Keyboard Shortcuts
 
