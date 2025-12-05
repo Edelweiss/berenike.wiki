@@ -406,7 +406,7 @@ For administrators:
 
 - [[Admin Dashboard]] - Overview of admin features
 - [[Adding New Records]] - Creating finds, buckets, etc.
-- [[User Guide Home]] - Return to main guide
+- [[User Guide]] - Return to main guide
 
 ---
 
