@@ -490,11 +490,11 @@ Data currency depends on:
 
 ## Related Topics
 
-- [Adding New Records](./Adding-New-Records.md) - Create new finds
-- [FileMaker Integration](./FileMaker-Integration.md) - Bulk data import
-- [HeidICON Integration](./HeidICON-Integration.md) - View images
-- [Admin Dashboard](./Admin-Dashboard.md) - Quick navigation
-- [User Guide Home](./User-Guide.md) - Return to main guide
+- [[Adding New Records]] - Create new finds
+- [[FileMaker Integration]] - Bulk data import
+- [[HeidICON Integration]] - View images
+- [[Admin Dashboard]] - Quick navigation
+- [[User Guide]] - Return to main guide
 
 ---
 
