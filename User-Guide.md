@@ -12,39 +12,39 @@ Welcome to the Berenike Archaeological Resources Database user guide. This docum
 
 ### Core Topics
 
-1. **[User Management](./User-Management.md)**
+1. **[[User Management]]**
    - Creating and managing user accounts
    - User roles and permissions
    - Password management
    - Profile settings
 
-2. **[Adding New Records](./Adding-New-Records.md)**
+2. **[[Adding New Records]]**
    - Creating new trenches/excavations
    - Adding loci
    - Creating buckets
    - Adding finds
    - Relationships between entities
 
-3. **[Adding Images to HeidICON](./HeidICON-Integration.md)**
+3. **[[HeidICON Integration]]**
    - Understanding HeidICON integration
    - Image identifiers (ID, UUID, System Object ID)
    - Linking images to finds
    - Best practices for image management
 
-4. **[Viewing and Searching Finds](./Viewing-Finds.md)**
+4. **[[Viewing Finds]]**
    - Browse finds database
    - Search and filter options
    - Viewing find details
    - Understanding find relationships
    - Export options
 
-5. **[FileMaker Data Integration](./FileMaker-Integration.md)**
+5. **[[FileMaker Integration]]**
    - Importing FileMaker data
    - Field mappings
    - Data synchronization
    - Bulk updates from CSV/XML
 
-6. **[Admin Dashboard](./Admin-Dashboard.md)**
+6. **[[Admin Dashboard]]**
    - Dashboard overview
    - Quick actions
    - Statistics and reports
