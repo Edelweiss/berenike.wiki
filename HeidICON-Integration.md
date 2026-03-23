@@ -12,6 +12,24 @@ This guide explains how the Berenike database integrates with HeidICON, Heidelbe
 - [Best Practices](#best-practices)
 - [Troubleshooting](#troubleshooting)
 
+## heidICON Import
+
+See tab [heidICON-import](https://docs.google.com/spreadsheets/d/1kt0MHE1ovO9KjZhhwI38u_Kbhtzbl_D1ZjBkIUzgcVA/edit?gid=519889506#gid=519889506) in Google Sheets for field reference and mapping.
+
+Multiple picture files can be entered comma-separated.
+If the GND of the photographer is known, the field res_autor_lok is unnecessary.
+Further fields wanted?
+Fundort, Funddatum, Entstehungsort, Entstehungsdatum, Epoche/Periode, Kultur AAT, eine Zusammenfassung in Objektbeschreibung
+
+### Workflow
+
+1. **Upload all images** into the internal pool as "Aufnahmedatensätze"; during upload, choose „Objekttyp“ = „Aufnahme/Reproduktion“ and upload into „Propylaeum > Berenike Project - Uni Heidelberg (intern)“
+2. **Set all metadata** that is identical to the records, such as Reproduktionstyp, Rechtsstatus, manually by using the „Gruppeneditor“ tool.
+3. Send the **import file** to the Heidelberg UB, ℅ Maylein or Ekimotcheva.
+4. _Werkdatensätze will be created._
+5. _If necessary, make adjustments to the „Werkdatensätze“ using the „Gruppeneditor“ tool._
+6. When everything is fine and the proper rights are applied, **move the data to the public pool** „Propylaeum > Berenike Project - Uni Heidelberg“ using the „Gruppeneditor“ tool.
+
 ## What is HeidICON?
 
 **HeidICON** is Heidelberg University's image database and digital repository for archaeological, art historical, and cultural heritage images.
