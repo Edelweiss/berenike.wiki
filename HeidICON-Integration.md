@@ -4,7 +4,7 @@ This guide explains how the Berenike database integrates with HeidICON, Heidelbe
 
 ## Table of Contents
 
-- [⏫ heidICON Import](#heidICON-Import)
+- [⏫ heidICON Import](#-heidICON-Import)
 - [What is HeidICON?](#what-is-heidicon)
 - [Understanding HeidICON Identifiers](#understanding-heidicon-identifiers)
 - [Linking Images to Finds](#linking-images-to-finds)
