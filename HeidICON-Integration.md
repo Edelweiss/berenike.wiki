@@ -17,10 +17,10 @@ This guide explains how the Berenike database integrates with HeidICON, Heidelbe
 
 See tab [heidICON-import](https://docs.google.com/spreadsheets/d/1kt0MHE1ovO9KjZhhwI38u_Kbhtzbl_D1ZjBkIUzgcVA/edit?gid=519889506#gid=519889506) in Google Sheets for field reference and mapping.
 
-Multiple picture files can be entered comma-separated.
-If the GND of the photographer is known, the field res_autor_lok is unnecessary.
-Further fields wanted?
-Fundort, Funddatum, Entstehungsort, Entstehungsdatum, Epoche/Periode, Kultur AAT, eine Zusammenfassung in Objektbeschreibung
+* Multiple picture files can be entered comma-separated.
+* If the GND of the photographer is known, the field res_autor_lok is unnecessary.
+* Further fields wanted?
+ * Fundort, Funddatum, Entstehungsort, Entstehungsdatum, Epoche/Periode, Kultur AAT, eine Zusammenfassung in Objektbeschreibung
 
 ### Workflow
 
