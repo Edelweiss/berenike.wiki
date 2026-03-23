@@ -4,7 +4,7 @@ This guide explains how the Berenike database integrates with HeidICON, Heidelbe
 
 ## Table of Contents
 
-- [heidICON Import](#heidICON-Import)
+- [⏫ heidICON Import](#⏫-heidICON-Import)
 - [What is HeidICON?](#what-is-heidicon)
 - [Understanding HeidICON Identifiers](#understanding-heidicon-identifiers)
 - [Linking Images to Finds](#linking-images-to-finds)
@@ -13,7 +13,7 @@ This guide explains how the Berenike database integrates with HeidICON, Heidelbe
 - [Best Practices](#best-practices)
 - [Troubleshooting](#troubleshooting)
 
-## heidICON Import
+## ⏫ heidICON Import
 
 See tab [heidICON-import](https://docs.google.com/spreadsheets/d/1kt0MHE1ovO9KjZhhwI38u_Kbhtzbl_D1ZjBkIUzgcVA/edit?gid=519889506#gid=519889506) in Google Sheets for field reference and mapping.
 
