@@ -20,7 +20,13 @@ See tab [heidICON-import](https://docs.google.com/spreadsheets/d/1kt0MHE1ovO9KjZ
 * Multiple picture files can be entered comma-separated.
 * If the GND of the photographer is known, the field res_autor_lok is unnecessary.
 * Further fields wanted?
- * Fundort, Funddatum, Entstehungsort, Entstehungsdatum, Epoche/Periode, Kultur AAT, eine Zusammenfassung in Objektbeschreibung
+  * Fundort
+  * Funddatum
+  * Entstehungsort
+  * Entstehungsdatum
+  * Epoche/Periode
+  * Kultur AAT
+  * Zusammenfassung in Objektbeschreibung
 
 ### Workflow
 
